@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Task — Table, Audio & Video</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="wrapper">
+        <h1>Task:</h1>
+        <table class="the-table" id="marksTable" aria-label="The Table">
+            <caption>The Table</caption>
+            <thead>
+                <tr>
+                    <th>First Name</th>
+                    <th>Second Name</th>
+                    <th>Markes</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Ahmed</td>
+                    <td>Fathy</td>
+                    <td class="mark">60</td>
+                </tr>
+                <tr>
+                    <td>Momen</td>
+                    <td>Mostafa</td>
+                    <td class="mark">70</td>
+                </tr>
+                <tr>
+                    <td>Fares</td>
+                    <td>Mohamed</td>
+                    <td class="mark">75</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="2">Total</td>
+                    <td id="totalCell">205</td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <div class="note">The &lt;Div&gt; is very important</div>
+
+        <div class="media">
+            <audio controls preload="none">
+                <source src="audio/cheer-sound.wav" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </div>
+
+        <div class="media big-video">
+            <video controls preload="metadata">
+                <source src="video/pp.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+    </div>
+</body>
+</html>
