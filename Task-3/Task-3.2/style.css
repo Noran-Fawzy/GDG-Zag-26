@@ -1,0 +1,161 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: #f5f5f5;
+    line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+    background: #000;
+    text-align: center;
+    padding: 15px;
+}
+
+.navbar a {
+    color: white;
+    margin: 0 20px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.navbar a:hover {
+    opacity: 0.7;
+}
+
+/* Hero */
+.hero {
+    background: url("images/image-2.png") center/cover no-repeat;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-shadow: 2px 2px 4px #000;
+}
+
+.hero h1 {
+    font-size: 70px;
+    margin-bottom: 10px;
+}
+
+/* Sections */
+.section {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.about-text {
+    margin: 15px auto;
+    max-width: 750px;
+}
+
+.quote {
+    font-style: italic;
+    background: #fff4d9;
+    padding: 15px;
+    border-left: 5px solid #e6b800;
+}
+
+/* Menu */
+.tab-btn {
+    padding: 10px 25px;
+    margin: 5px;
+    cursor: pointer;
+    background: #ddd;
+    font-size: 16px;
+    display: inline-block;
+}
+
+input[type="radio"] {
+    display: none;
+}
+
+#eat-tab:checked+label[for="eat-tab"],
+#drink-tab:checked+label[for="drink-tab"] {
+    background: #000;
+    color: #fff;
+}
+
+#eat-menu,
+#drink-menu {
+    display: none;
+}
+
+#eat-tab:checked~#eat-menu,
+#drink-tab:checked~#drink-menu {
+    display: block;
+}
+
+.menu-box {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: left;
+    margin-top: 20px;
+}
+
+.menu-box h3 {
+    margin-top: 20px;
+}
+
+.price {
+    float: right;
+    font-weight: bold;
+}
+
+/* Map */
+.map {
+    width: 100%;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+/* Form */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form input,
+.form textarea {
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+}
+
+.form button {
+    padding: 12px;
+    background: #000;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.form button:hover {
+    opacity: 0.8;
+}
+
+/* Footer */
+footer {
+    background: #000;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}

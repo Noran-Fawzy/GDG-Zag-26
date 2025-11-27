@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task-3</title>
+</head>
+<body>
+    <h2>Basic HTML Form Elements</h2>
+    <form>
+        <!-- Personal Information -->
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="username">Name (Text):</label>
+            <input type="text" id="username" name="username" placeholder="Enter your name">
+        </fieldset>
+
+        <!-- Contact -->
+        <fieldset>
+            <legend>Contact & Security</legend>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="example@mail.com"><br><br>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" placeholder="Enter password">
+        </fieldset>
+
+        <!-- Preferences -->
+        <fieldset>
+            <legend>Preferences</legend>
+
+            <label for="favColor">Favorite Color:</label>
+            <input type="color" id="favColor" name="favColor">
+        </fieldset>
+
+        <!-- Range -->
+        <fieldset>
+            <legend>Range & Options</legend>
+
+            <label for="volume">Volume (Range 0-100):</label>
+            <input type="range" id="volume" min="0" max="100" value="50"><br><br>
+
+            <p>Select your favorite pet:</p>
+
+            <input type="radio" id="dog" name="pet" value="dog">
+            <label for="dog">Dog</label> <br>
+
+            <input type="radio" id="cat" name="pet" value="cat">
+            <label for="cat">Cat</label> <br>
+
+            <input type="radio" id="bird" name="pet" value="bird">
+            <label for="bird">Bird</label> <br><br>
+
+            <p>Interests (Check all that apply):</p>
+
+            <input type="checkbox" id="coding" name="interest" value="coding">
+            <label for="coding">Coding</label> <br>
+
+            <input type="checkbox" id="music" name="interest" value="music">
+            <label for="music">Music</label> <br>
+
+            <input type="checkbox" id="travel" name="interest" value="travel" checked>
+            <label for="travel">Travel</label> <br>
+        </fieldset>
+
+        <!-- Country Select -->
+        <fieldset>
+            <legend>Selection</legend>
+
+            <label for="country">Choose a Country:</label>
+            <select id="country">
+                <option>United Kingdom</option>
+                <option>United States</option>
+                <option>Egypt</option>
+                <option>Germany</option>
+            </select>
+        </fieldset>
+
+        <!-- Comments -->
+        <fieldset>
+            <legend>Comments</legend>
+
+            <label for="comments">Your Comments (Textarea):</label><br>
+            <textarea id="comments" rows="5" cols="40" placeholder="Write your comments..."></textarea>
+        </fieldset>
+
+        <!-- File Upload -->
+        <fieldset>
+            <legend>File Upload</legend>
+
+            <label for="fileUpload">Upload a File:</label>
+            <input type="file" id="fileUpload">
+        </fieldset>
+
+        <!-- Special Inputs -->
+        <fieldset>
+            <legend>Specialized Text Inputs</legend>
+
+            <label for="search">Search this site:</label>
+            <input type="search" id="search" placeholder="Search here..."><br><br>
+
+            <label for="website">Your Website URL:</label>
+            <input type="url" id="website" placeholder="https://example.com">
+        </fieldset>
+
+        <!-- Date & Time -->
+        <fieldset>
+            <legend>Date & Time</legend>
+
+            <label for="date">Date:</label>
+            <input type="date" id="date"><br><br>
+
+            <label for="month">Month:</label>
+            <input type="month" id="month"><br><br>
+
+            <label for="time">Time:</label>
+            <input type="time" id="time">
+        </fieldset>
+
+        <!-- Datalist -->
+        <fieldset>
+            <legend>Datalist (Suggestions)</legend>
+
+            <label for="browser">Choose a Browser (with suggestions):</label>
+            <input id="browser" list="browsers" placeholder="Select a browser">
+
+            <datalist id="browsers">
+                <option value="Chrome">
+                <option value="Edge">
+                <option value="Firefox">
+                <option value="Safari">
+                <option value="Opera">
+            </datalist>
+        </fieldset>
+        <br>
+        <button type="submit">Submit Form</button>
+        <button type="reset">Clear Form</button>
+    </form>
+</body>
+</html>
