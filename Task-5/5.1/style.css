@@ -1,0 +1,110 @@
+/* General */
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+/* ========== Assignment 1 ========== */
+
+.assign-1 div {
+    width: 300px;
+    height: 60px;
+    margin: 15px auto;
+    background-color: #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+}
+
+/* Empty div becomes red */
+.assign-1 div:empty {
+    background-color: red;
+}
+
+/* ========== Assignment 2 ========== */
+
+.assign-2>div {
+    width: 350px;
+    margin: 20px auto;
+    background-color: #ddd;
+    height: 60px;
+    line-height: 60px;
+    font-size: 20px;
+    position: relative;
+}
+
+/* first letter style */
+.assign-2>div::first-letter {
+    background-color: #009688;
+    color: white;
+    padding: 0 10px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* ========== Assignment 3 ========== */
+
+.assign-3 p {
+    width: 400px;
+    margin: 15px auto;
+    padding: 15px;
+    background-color: #eee;
+    position: relative;
+}
+
+/* Triangle before */
+.assign-3 p::before {
+    content: "";
+    position: absolute;
+    left: -25px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 0;
+    height: 0;
+    border: 10px solid transparent;
+    border-right-color: #e91e63;
+}
+
+/* Person name after */
+.assign-3 p::after {
+    content: attr(data-person);
+    position: absolute;
+    left: -95px;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #ccc;
+    padding: 8px 15px;
+}
+
+/* ========== Assignment 4 ========== */
+
+/* Counter reset */
+.assign-4 {
+    counter-reset: product-counter;
+}
+
+/* Each paragraph gets counter */
+.assign-4 p {
+    width: 400px;
+    margin: 10px auto;
+    padding: 15px;
+    background-color: #eee;
+    position: relative;
+    counter-increment: product-counter;
+    border-right: 5px solid red;
+}
+
+/* Add index number */
+.assign-4 p::before {
+    content: counter(product-counter);
+    position: absolute;
+    left: -45px;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: red;
+    color: white;
+    padding: 12px 17px;
+    font-weight: bold;
+}

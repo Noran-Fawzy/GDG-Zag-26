@@ -1,0 +1,111 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f6f6f6;
+    padding: 20px;
+}
+
+.task {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+/* ================= Task 1 ================= */
+.task1-content {
+    display: flex;
+    gap: 15px;
+}
+
+.task1-content p {
+    width: 60%;
+    line-height: 1.6;
+}
+
+.task1-content img {
+    width: 40%;
+    border-radius: 4px;
+}
+
+/* ================= Task 2 ================= */
+.rectangles {
+    display: flex;
+    gap: 10px;
+}
+
+.rect {
+    padding: 10px 15px;
+    color: #fff;
+    font-size: 14px;
+}
+
+.r1 {
+    background: #d32f2f;
+}
+
+.r2 {
+    background: #2e7d32;
+}
+
+.r3 {
+    background: #5c6bc0;
+}
+
+.r4 {
+    background: #fdd835;
+    color: #000;
+}
+
+/* ================= Task 3 ================= */
+.squares {
+    position: relative;
+    height: 180px;
+}
+
+.square {
+    width: 100px;
+    height: 100px;
+    position: absolute;
+}
+
+.red {
+    background: #c62828;
+    top: 0;
+    left: 40px;
+}
+
+.cyan {
+    background: #00acc1;
+    top: 30px;
+    left: 60px;
+}
+
+.purple {
+    background: #8e24aa;
+    top: 60px;
+    left: 80px;
+}
+
+/* ================= Task 4 ================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+thead {
+    background: #eee;
+}
